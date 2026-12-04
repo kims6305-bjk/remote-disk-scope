@@ -1,5 +1,7 @@
 # remote-disk-scope
 
+> **EN:** Analyze and auto-organize a remote PC's disk over SSH without installing anything. Move-only cleanup with undo. Python stdlib.
+
 **한국어** | [English](README.en.md)
 
 ![remote-disk-scope 개요](docs/infographic.ko.png)
